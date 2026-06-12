@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-pink: #FF007F;
+  --color-brand-blue: #00D1FF;
+  --color-studio-dark: #080808;
+  --color-studio-card: #0C0C0C;
+  --color-studio-element: #111111;
+  --color-studio-input: #151515;
+}
+
+/* Custom scrollbars for the Sophisticated Dark dashboard */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080808;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #222222;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FF007F;
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(255, 0, 127, 0.15);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(0, 209, 255, 0.35);
+  }
+}
+
+.asmr-glow-active {
+  animation: pulse-glow 3s infinite;
+}
+

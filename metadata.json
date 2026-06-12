@@ -1,0 +1,6 @@
+{
+  "name": "ASMR Candy Mouth Prompt Generator",
+  "description": "An interactive chatbot and prompt engineer designed to generate high-retention ASMR candy mouth image and video prompts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
